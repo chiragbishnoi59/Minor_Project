@@ -17,6 +17,7 @@ import ContactUs from "./routes/contact-us"
 import Services from "./routes/services"
 import  SmartSearchAssistant from "./routes/SmartSearchAssistant.tsx" 
 import  AiFileAnalyser from "./routes/AiFileAnalyser.tsx" 
+import { Analytics } from "./routes/analytics"
 
 const App = () => {
   return (
@@ -47,6 +48,7 @@ const App = () => {
 
           <Route path="/smart-search" element={<SmartSearchAssistant />} />
           <Route path="/file-analyser" element={<AiFileAnalyser />} />
+          <Route path="/analytics" element={<Analytics />} />
           
         </Route>
       </Routes>
